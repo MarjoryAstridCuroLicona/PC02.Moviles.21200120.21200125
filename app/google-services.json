@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "806209620916",
+    "project_id": "pc2-moviles-d654d",
+    "storage_bucket": "pc2-moviles-d654d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:806209620916:android:c8aaf1b27d81ce8a9680e1",
+        "android_client_info": {
+          "package_name": "practica1.moviles.pc02moviles2120012021200125"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVljngHBolYxIpd5Bn10V4CswXXzUljNA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
